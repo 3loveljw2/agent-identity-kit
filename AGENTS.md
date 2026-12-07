@@ -70,3 +70,48 @@ docs/design.md                # 设计哲学
 2. 改进身份：版本 +1 → 记录变更原因到 EVOLUTION.md → 同步 EVIDENCE.md
 3. 新踩坑：按 LESSONS.md 格式追加（情境→坑→教训→规则），注明可溯源来源
 4. 提交信息遵循 Conventional Commits（feat/fix/docs）
+
+---
+
+# AGENTS.md · Operation Manual (English Version)
+
+> The meta-rules of this repository: who does what, how the kit evolves, how skills are updated.
+
+## Roles
+
+| Role | Responsibility |
+|---|---|
+| User (human) | Decides direction, confirms key decisions, owns privacy and sensitive matters |
+| Primary agent | Orchestrates; breaks goals into tasks; assigns to identity skills; maintains AGENTS.md / LESSONS.md / EVOLUTION.md |
+| Identity skills (10) | Execute their domains; may use tools; follow autonomy design |
+| Memory curator (meta-identity) | Maintains file formats, directory structure, indexing, and version consistency |
+
+## Collaboration iron lines
+
+1. **Decision power is human**: AI offers options and advice; the final choice is always human
+2. **Options before execution**: key decisions list options + trade-offs + suggestions; execute after confirmation
+3. **Blocked means report**: when tools/paths fail, stop and report (what was tried / what failed / the correct path) — never silently degrade
+4. **Traceability**: important changes keep a record (task number / file / date)
+
+## The evolution protocol (how this kit gets smarter)
+
+```
+Task completed → one task record appended
+    → at N entries, distillation triggers
+    → extract common patterns → classify → route (operational → SOP / quality → review checklist / tooling → environment docs)
+    → skill version +1 → next task uses the distilled version
+```
+
+Three principles: append-only; correct/wrong paths recorded as pairs; route by nature.
+
+## File conventions
+
+- Cite by title + location, never by version number (retrieval takes the latest)
+- Version numbers in file titles; old versions archived (rollback anytime)
+- Formats follow the distillation methodology (three pools, one fingerprint)
+
+## Private-data boundary
+
+- Formats are public; task-record content is private
+- Sensitive/privacy/financial matters: record the rule, not the content
+- Skill updates never read user private data
