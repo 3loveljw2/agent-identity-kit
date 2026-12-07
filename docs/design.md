@@ -2,7 +2,7 @@
 
 ## 为什么做这个
 
-一个 16 岁少年用 AI 从零搭系统的过程中发现：AI 很强，但**没有角色、没有边界、没有进化机制**。同一个 AI 一会儿是文案、一会儿是代码、一会儿是客服——每次都要重新教。于是把"人怎么组织团队"的模式搬给 AI：**给每个任务场景一个明确的身份**（能力 + 流程 + 交付物 + 边界）。
+在用一个 AI 从零搭系统的过程中发现：AI 很强，但**没有角色、没有边界、没有进化机制**。同一个 AI 一会儿是文案、一会儿是代码、一会儿是客服——每次都要重新教。于是把"人怎么组织团队"的模式搬给 AI：**给每个任务场景一个明确的身份**（能力 + 流程 + 交付物 + 边界）。
 
 ## 三个设计支柱
 
@@ -26,3 +26,29 @@
 - 技能包定义"怎么做"，不替人决定"做什么"——决策权永远在人
 - 实证只记录可核验事实，不夸大、不编造
 - 敏感信息永不入仓
+
+---
+
+# Design Philosophy (English Version)
+
+> Why this kit is designed the way it is.
+
+## 1. Why identities, not one super-prompt
+
+A single blank chat being architect + implementer + reviewer + writer at once produces demo-grade output. Separating identities with distinct responsibilities, deliverables, and acceptance criteria produces product-grade output. Division of labor is as true for AI teams as for human ones.
+
+## 2. Why self-evolving
+
+Static skills rot: tools update, environments drift, new pitfalls appear. The distillation mechanism (record → distill → version) lets the kit absorb real experience continuously. Public evolution log + lessons log = the trust mechanism.
+
+## 3. Why evidence-first
+
+In the AI-content flood of 2026, "trust me" is worthless. Every identity carries verifiable evidence (EVIDENCE.md); mistakes are public too (LESSONS.md). Scars are more persuasive than slides.
+
+## 4. Why dual paths
+
+No single forced path: use-as-is (fast lane) or adaptive exploration (personal optimum). The methodology stays constant; delivery forms vary.
+
+## 5. Sovereignty by design
+
+Generation/computation by AI; judgment/decision by human. Identity autonomy designs make the boundary explicit (may / may not / when to escalate).
