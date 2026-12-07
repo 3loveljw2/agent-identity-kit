@@ -25,3 +25,17 @@
 
 - 代码/技能定义：MIT
 - 文档：CC BY 4.0
+
+---
+
+# Contributing (English Version)
+
+This is a **skill-pack repository** (agent identity design). Contributions that make identities more practical are most valuable:
+
+1. **New identity proposals**: what role is missing from the 10? Please give: identity statement / core capabilities / workflow / deliverable template / acceptance criteria / autonomy design
+2. **Distillation-rule improvements**: how to make evolution faster and more accurate
+3. **Boundary suggestions**: the line between "may" and "may not" for an identity
+
+**Not accepted**: identities without real usage scenarios; purely stylistic rewrites; anything violating the "AI offers options, humans decide" principle.
+
+Documents CC BY 4.0; contributions must accept the same license.
