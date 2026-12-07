@@ -2,8 +2,8 @@
 
 [![Docs Check](https://github.com/3loveljw2/agent-identity-kit/actions/workflows/docs-check.yml/badge.svg)](https://github.com/3loveljw2/agent-identity-kit/actions/workflows/docs-check.yml)
 
-> **给任何 AI 编码助手一支"技术团队"——10 个可加载的身份技能，会进化，带实证。**
-> Built by a 16-year-old · 用 AI 从零搭建系统的一年沉淀
+> **给任何 AI 编码助手一支"技术团队"——10 个可加载的身份技能，会进化，附公开踩坑日志。**
+> 一年真实项目里磨出来的角色分工与审查协议，不是空项目里的设计。
 
 ## 这是什么
 
@@ -28,13 +28,13 @@
 这不是静态的技能文件集。每个身份按"蒸馏机制"运转：任务留痕 → 经验提炼 → 技能更新，进化记录在 [EVOLUTION.md](EVOLUTION.md) 公开可见，踩坑教训在 [LESSONS.md](LESSONS.md) 公开可查——**你 star 的是一个每周在变聪明、且把错误也摊开给你看的团队**。
 
 **② 实证优先（Evidence-First）**
-2026 年 GitHub 被 AI 生成内容淹没，"可验证的真人真实产出"是稀缺信任品。每个身份的能力都有真实使用证据（见 [EVIDENCE.md](EVIDENCE.md)）：7/7 通过的测试、565 份真题题库、99 条任务记录、多轮实战——不是 PPT。
+2026 年 GitHub 被 AI 生成内容淹没，能打开验证的东西不多。每个身份都对应真实用过的场景与可跑的测试（见 [EVIDENCE.md](EVIDENCE.md)）：流程能复现、测试能失败、踩过的坑写在 [LESSONS.md](LESSONS.md)——不是 PPT。
 
 **③ 双路径（Two Paths）**
 不给你唯一的死路径：**落地即用**（通用最优）或**自适应探索**（[EXPLORE.md](EXPLORE.md)，你的 Agent 扫描环境→试验→蒸馏→形成你环境的最优）。方法论不变，交付形态你选。
 
-**④ 少年造 AI（16 y/o）**
-这个技能包不是课堂作业：它来自一个 16 岁少年用 AI 从零搭建学习系统的一年实战（2025-12 起方法实践 + 2026-08 起系统化落地）——由它管理的系统真实撑起了 565 份真题题库、AI 出卷引擎、官网多页站。
+**④ 从真实系统里长出来的（Not a demo）**
+这套东西不是在空项目里设计出来的。它来自一个每天在用的系统：出卷、资料整理、站点发布、任务留痕——每个角色都是被具体某件事逼出来的，不是先定职位再找需求。
 
 ## 快速开始：两条路，你选
 
