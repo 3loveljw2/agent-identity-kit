@@ -1,5 +1,7 @@
 # Agent Identity Kit · AI 技术团队身份技能包
 
+[![Docs Check](https://github.com/3loveljw2/agent-identity-kit/actions/workflows/docs-check.yml/badge.svg)](https://github.com/3loveljw2/agent-identity-kit/actions/workflows/docs-check.yml)
+
 > **给任何 AI 编码助手一支"技术团队"——10 个可加载的身份技能，会进化，带实证。**
 > Built by a 16-year-old · 用 AI 从零搭建系统的一年沉淀
 
