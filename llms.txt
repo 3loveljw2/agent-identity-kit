@@ -1,6 +1,6 @@
 # agent-identity-kit
 
-> An evolving, evidence-first kit of 10 AI agent identities — give any AI coding assistant a full technical team. Built by a 16-year-old from a year of real use.
+> An evolving, evidence-first kit of 10 AI agent identities — give any AI coding assistant a full technical team. Built from a year of real use.
 
 ## Key documents
 
@@ -12,3 +12,20 @@
 - [LESSONS.md](LESSONS.md): Lessons log — real mistakes and rules (organizational scars).
 - [skills/](skills/): The 10 identity skills (architect / implementation / QA / docs / release / demo / security / community / planner / memory).
 - [docs/design.md](docs/design.md): Design philosophy.
+
+---
+
+# agent-identity-kit · 中文说明
+
+> 一套可进化、证据优先的 10 个 AI 智能体身份技能包——给你的 AI 编程助手一整支技术团队。从一年的真实使用中构建。
+
+## 关键文档
+
+- [README.md](README.md)：是什么、有何不同、双路径快速上手（直接用 / 自适应探索）。
+- [AGENTS.md](AGENTS.md)：操作手册——怎么用、技能包如何进化（蒸馏协议）。
+- [EXPLORE.md](EXPLORE.md)：路径 B——自适应探索协议（环境扫描 → 试错 → 蒸馏 → 个人化适配）。
+- [EVOLUTION.md](EVOLUTION.md)：公开进化日志——每次版本变化及原因。
+- [EVIDENCE.md](EVIDENCE.md)：实证清单——每个身份的真实使用证据。
+- [LESSONS.md](LESSONS.md)：踩坑日志——真实错误与规则（组织伤疤）。
+- [skills/](skills/)：10 个身份技能（架构 / 实现 / 审查 / 文档 / 发布 / 演示 / 安全 / 社区 / 策划 / 记忆）。
+- [docs/design.md](docs/design.md)：设计哲学。
