@@ -75,3 +75,43 @@
 
 ## 12. 测试数量三处不一致（2026-08-15，外部评审抓出）
 仓库同时存在三处测试数字：CHANGELOG/主页"10/10"、spec-001-cli.md"7 个用例"、EVIDENCE.md"7/7"。外部 AI 评审逐文件核验时发现。教训：**数字必须单一事实源**——测试数量变更时，同步所有引用它的文件（spec/CHANGELOG/EVIDENCE/README）；或引用处写"测试见 tests/"而非具体数字。
+
+---
+
+# LESSONS.md · Lessons Log / Organizational Scars (English Version)
+
+> **These skills are not slides — they grew out of real pits.** This log publicly records the kit's and its mother system's real mistakes and lessons (not bad code — "why it was wrong, how to avoid it"). Updated regularly.
+> Format: context → pit → lesson → rule. Every entry really happened and is traceable.
+
+## Batch 1 (2026-08, real records)
+
+**1. Web publishing: create vs update confusion (here.now)** — updating the homepage, mistakenly PUT to a nonexistent slug; POST creates a *new* site. → Rule: confirm the target exists before publishing; update = PUT same slug; new = POST; check the list first (release-engineer / web-publisher).
+
+**2. Web publishing: wrong Content-Type (here.now)** — uploading HTML without `text/html; charset=utf-8`; the browser downloads instead of rendering. → Rule: Content-Type checklist for the upload path; verify in an incognito window (old cache).
+
+**3. GitHub: Contents API updates need the sha** — 422 "sha wasn't supplied"; updates to existing files must pass the current sha. → Rule: GET the sha first, then PUT (implementation-engineer / release-engineer).
+
+**4. GitHub: git push blocked by the network** — github.com:443 timeouts in some networks while HTTPS APIs still work. → Rule: single-file uploads via the Contents API are most reliable; use `http.version HTTP/1.1` to mitigate TLS drops (release-engineer).
+
+**5. Knowledge base: uploader had no target-folder parameter** — files landed in the root and needed a second move. → Rule: batch upload = root → batch move → verify ownership after moving (memory-curator).
+
+**6. File ops: parallel-write directory race** — parallel file_write to one directory: "success" but files lost (500 file exists). → Rule: mkdir first, then write files one by one; verify existence after writing (implementation-engineer).
+
+**7. Copyright: wrong license selection** — CC BY 4.0 is a document license, not code; a 381-byte Chinese blurb is not the official text and GitHub shows NOASSERTION. → Rule: docs = CC BY 4.0 (official full text); code = MIT/Apache; runnable code registered before open-sourcing (release-engineer).
+
+**8. Particles: repulsion models naturally "keep distance"** — halo effect needed attraction + minimum distance + tangential orbit. → Rule: define attract / repel / mix before writing the physics (demo-engineer).
+
+**9. Particles: drag too strong, particles flung away** — drag 0.14 too high + 3% damping too slow. → Rule: halve drag (0.06), boost near-cursor recovery (8%), cap velocity; test the fast-move boundary (demo-engineer).
+
+**10. Copyright: minors need guardian materials** — a minor copyright holder needs: guardian acknowledgment letter + household register + guardian ID + co-signed pages. → Rule: branch the materials checklist by applicant identity (minor / adult) (memory-curator).
+
+**11. Platform publishing: new-account cold start** — Zhihu/Juejin posts with no traffic is normal cold start, not a content problem. → Rule: manage launch expectations — the real breakout arenas are HN / Reddit (community-maintainer).
+
+**12. Inconsistent test counts in three places (2026-08-15, caught by external review)** — the repo showed "10/10" in CHANGELOG/homepage, "7 cases" in spec-001-cli.md, and "7/7" in EVIDENCE.md. Lesson: **numbers need a single source of truth** — when test counts change, sync every file that references them (spec/CHANGELOG/EVIDENCE/README), or reference "see tests/" instead of specific numbers.
+
+## Update rules
+
+- Every quarter or after 10 real tasks, organize one batch
+- Each entry must be: real + traceable (task-record number / repo link)
+- Linked with EVOLUTION.md: distilled rules from pits → written back into the matching SKILL.md
+- Only lessons recorded, never sensitive info (keys / privacy never appear in this log)
