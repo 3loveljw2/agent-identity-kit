@@ -39,3 +39,47 @@ GitHub 上"看起来很专业"的 AI 生成仓库越来越多。本技能包的�
 - 每个身份每完成一个新的真实任务 → 追加一行到本清单
 - 只记录**可核验**的实证（有链接/有文件/可复现），不记录口头声称
 - 与 EVOLUTION.md 联动：进化必有实证，实证推动进化
+
+---
+
+# EVIDENCE.md · Evidence List (English Version)
+
+> **Methodology + executable carrier + verifiable evidence** — in the 2026 AI-content flood, few things can be opened, run, and failed. This list records each identity's real scenarios, with checkable entry points wherever possible.
+
+## Why evidence is needed
+
+GitHub is increasingly full of "professional-looking" AI-generated repos. This kit's differentiating promise: **every capability has a real usage record** — not a slide deck.
+
+## Evidence table
+
+| Identity | Evidence | How to verify |
+|---|---|---|
+| Technical Architect | Designed the minimal executable architecture for self-evolving-agent (ARCHITECTURE.md: 5C modules / interface contracts / ADR-001 selection / P0–P3 landing) | github.com/3loveljw2/self-evolving-agent/blob/main/ARCHITECTURE.md |
+| Implementation Engineer | Implemented sea CLI P0 (init/add/status/read; local-first Markdown memory; Typer; fully typed), **19/19 tests passing (96.6% coverage)** | github.com/3loveljw2/self-evolving-agent (sea CLI) + test records |
+| Quality Reviewer | Built the sea test suite (auto-tiering / forced-level / invalid input / read-write roundtrip / stats), reviewing independently of the implementer | Same repo, tests reproducible |
+| Technical Writer | llms.txt + README optimization for 3 repos (60-second principle / Quick Start) | Visible at the roots of the 3 repos |
+| Release Engineer | Homepage LICENSE completion (official CC BY 4.0 text), versioning and archiving standards | github.com/3loveljw2/3loveljw2/LICENSE |
+| Demo Engineer | Personal homepage v5.x — 3 themes × 3 languages × particle interaction (the portfolio produced by this kit) | frosty-acorn-peqs.here.now |
+| Planner | Open-source technical-team needs mining (3 thinking sub-agents + trace-dig method → the 10-identity list) | The birth process of this repo |
+| Memory Curator | AGENTS.md evolution protocol + task-record system (every task traced since 2026-08, including failures and fixes) | Format public, content private |
+| Security Auditor | Copyright-registration red lines (runnable code registered before open-sourcing), the three-must-save release standard | Registration archives |
+| Community Maintainer | Release copy pack for 6 channels + platform publishing execution (CSDN / Juejin / Zhihu / Weibo) | Published content on each platform |
+
+## Mother-system evidence (the system this kit manages is really running)
+
+Not "how much was done" — what each thing forced into existence:
+
+| Real scenario | Capability forced into existence | Entry point |
+|---|---|---|
+| Daily operation of a multi-subject exam archive | Full-pipeline automation of download / dedup / indexing / tagging | Process docs |
+| Paper generation (human–AI decision separation) | Separation of generation and judgment; independent answer re-verification; finished-product-level re-check | Process docs + runnable tests |
+| Continuous iteration of a multi-page site | Design system / responsive adaptation / publish and rollback | Site accessible |
+| Daily task tracing | Every task written down, including wrong paths and how they were found | Format public, content private |
+
+> ⚠️ **Private-artifact boundary**: the four scenarios above run in a personal private system. Raw data (full exam texts, raw task logs) is not public — personal privacy and prior-rights protection. What is publicly verifiable: process docs (ARCHITECTURE / README / llms.txt), the test suite (reproducible), accessible sites. Deeper verification can be provided via desensitized samples (task-log excerpts, index-structure examples).
+
+## Update rules
+
+- Every new real task completed by an identity → one line appended
+- Only **verifiable** evidence (links / files / reproducible) — no verbal claims
+- Linked with EVOLUTION.md: evolution must have evidence; evidence drives evolution
