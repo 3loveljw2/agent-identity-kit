@@ -85,3 +85,26 @@
 - **路径 B**（本协议）：扫描 → 试验 → 蒸馏 → **你的环境最优**
 - 两条路共享同一套方法论（10 身份能力不变），区别只在"交付后是否再适配"
 - **建议**：先用 A 跑通一次，再决定要不要走 B 深挖——A 是快车道，B 是定制化
+
+---
+
+# EXPLORE.md · Adaptive Exploration Protocol (English Version)
+
+> Path B: let your agent explore your environment and distill its own optimal configuration, instead of loading preset identities.
+
+## When to use
+
+Your environment differs significantly from the defaults (team size / tech stack / delivery rhythm), and you want the skill kit to form the optimum for *your* environment.
+
+## The four steps
+
+1. **Environment scan**: agent scans your codebase / docs / tools / team conventions → writes an environment profile
+2. **Trial**: pick one real task; agent applies the matching identity skill and records the trace
+3. **Distillation**: extract what worked / what didn't → route (operational → SOP / quality → checklist / tooling → env docs)
+4. **Personal fit**: adjust identity parameters (autonomy level / output format / review gates) for your environment → skill version +1
+
+## Boundaries
+
+- Exploration never touches privacy / financial / health matters
+- Any new autonomy for an identity needs user confirmation
+- Rollback anytime (versions + git)
