@@ -2,55 +2,65 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-> An evolving, evidence-first kit of 10 AI agent identities — give any AI coding assistant a full technical team. Built from a year of real use.
+[![Docs Check](https://github.com/3loveljw2/agent-identity-kit/actions/workflows/docs-check.yml/badge.svg)](https://github.com/3loveljw2/agent-identity-kit/actions/workflows/docs-check.yml)
 
-```text
-Methodology → Identity (persona / work agreements / behavioral taboos)
-              → Execution (SOP / deliverable templates / acceptance criteria)
-              → Autonomy design (what it may do / may not do / when to escalate)
-```
+10 loadable role skills for AI coding agents (SKILL.md format; Claude Code, Cursor, Codex, Gemini CLI).
 
-**Core philosophy: "AI offers options; humans make decisions."** Generation and computation are AI's; judgment and decision are human.
+## Problem
 
-## Why it's different
+A single assistant in every role — architect, implementer, reviewer — reviews its own output on its own assumptions, and approves it. Each role here is a separate definition with its own inputs, deliverables, acceptance criteria and boundary:
 
-1. **Self-evolving**: not a static skill pack — every identity runs a distillation mechanism (task traces → experience extraction → skill updates). Public evolution log in EVOLUTION.md; mistakes openly checkable in LESSONS.md. Star a team that gets smarter weekly — and shows you its mistakes.
-2. **Evidence-first**: with AI-flooded GitHub in 2026, verifiable real output is a scarce trust good. Every identity's capability has real evidence (see EVIDENCE.md) — not a slide deck.
-3. **Two paths**: use-as-is (general best) or adaptive exploration (your agent scans the environment → experiments → distills → forms the optimum for your environment).
-4. **Built in production, not in a demo**: from a year of building a working system with AI. The system it manages really supports a multi-page site, an AI exam-generation engine, and daily task records.
+- **role separation**: the reviewer gets the artifact and the spec, never the author's reasoning;
+- **objections cite lines**: a review finding must point at a specific line;
+- **no self-confirmation**: generation and verification are separate passes.
 
 ## The 10 identities
 
 | Identity | Responsibility | Output |
 |---|---|---|
-| Technical Architect | Methodology → technical specs (5C modularization / ADR / selection) | ARCHITECTURE.md + skeleton |
-| Implementation Engineer | Specs → working, installable CLI/scripts (Typer / fully typed) | A pip-installable package |
-| Quality Reviewer | Independent quality gate (test pyramid / anti-self-confirmation traps) | tests + CI + review report |
-| Technical Writer | Understand in 30 seconds, run in 5 minutes (README five-piece set) | README + docs/ |
-| Release Engineer | semver / CHANGELOG / PyPI / LICENSE, end to end | Version + Release |
-| Demo Engineer | Runnable examples proving the methodology works | examples + GIF |
-| Security Auditor | Pre-release security review (OWASP MCP / secrets / dependencies) | SECURITY.md + report |
-| Community Maintainer | Issues/PRs / response SOP / retention | Templates + scripts |
-| Planner | Fragmented ideas → specs with acceptance criteria | PRD + Roadmap |
-| Memory Curator (meta-identity) | AGENTS.md / organizational scars / skill bootstrapping | Rules + retrospectives |
+| Technical Architect | methodology → technical spec (5C modularization / ADR / selection) | ARCHITECTURE.md + skeleton |
+| Implementation Engineer | spec → working, installable CLI/scripts (Typer, typed) | pip-installable package |
+| Quality Reviewer | independent quality gate (test pyramid / anti-self-confirmation) | tests + CI + review report |
+| Technical Writer | 30 seconds to understand, 5 minutes to run | README + docs/ |
+| Release Engineer | semver / CHANGELOG / PyPI / LICENSE | version + release |
+| Demo Engineer | runnable examples that prove the method works | examples + GIF |
+| Security Auditor | pre-release review (OWASP MCP / secrets / dependencies) | SECURITY.md + report |
+| Community Maintainer | issues / PRs, 24h response, contributor retention | templates + replies |
+| Planner | fragments → spec with acceptance criteria (PRD / scope control) | PRD + roadmap |
+| Memory Curator (meta) | AGENTS.md / distilled lessons / skill bootstrap | rules + retrospectives |
 
-## Quick start: two paths, your choice
+## How it works
 
-**Path A · use-as-is (fast lane, 30 seconds)**: load the skills, assign the identity, start working.
-**Path B · adaptive exploration**: let your agent read EXPLORE.md, scan your environment, experiment, distill, and form its own optimal configuration.
+- Each `skills/<name>/SKILL.md` is a self-contained role definition: responsibility, workflow, deliverable template, acceptance criteria, autonomy boundary.
+- **Evolution loop**: task → task log → at N records, distill → update the SKILL.md (version +1) → record in [EVOLUTION.md](EVOLUTION.md).
+- **Two modes**: use the skills as shipped, or follow [EXPLORE.md](EXPLORE.md) — the agent scans the local environment, runs small trials, distills what worked, and adapts the skill set.
+- Failure cases collected during use are in [LESSONS.md](LESSONS.md); evidence links are in [EVIDENCE.md](EVIDENCE.md).
 
-## Who it's for
+## Quick start
 
-Developers who want an AI team that improves weekly instead of a blank prompt that forgets yesterday; researchers studying agent-identity and skill-evolution mechanisms.
+```bash
+git clone https://github.com/3loveljw2/agent-identity-kit.git
+cp -r agent-identity-kit/skills/* ~/.claude/skills/   # or the skills directory of Cursor / Codex / Gemini CLI
+```
 
-**Methodology stays constant; you choose the delivery form.**
+## Files
 
-## Documents
+| File | Content |
+|---|---|
+| [AGENTS.md](AGENTS.md) | agent operating manual: how to use, how to evolve |
+| [EXPLORE.md](EXPLORE.md) | adaptive exploration protocol |
+| [EVOLUTION.md](EVOLUTION.md) | version history |
+| [EVIDENCE.md](EVIDENCE.md) | what each identity has been used for |
+| [LESSONS.md](LESSONS.md) | failure log: what went wrong, correct path, check |
+| [docs/design.md](docs/design.md) | design notes |
+| [llms.txt](llms.txt) | machine-readable index |
 
-- AGENTS.md (operation manual) · EXPLORE.md (adaptive exploration) · EVOLUTION.md (evolution log) · EVIDENCE.md (evidence list) · LESSONS.md (lessons log) · docs/design.md (design philosophy) · skills/ (the 10 identities)
+## Related
 
-⭐ Star it if this helps.
+- [self-evolving-agent](https://github.com/3loveljw2/self-evolving-agent) — the memory and distillation layer these skills run on
+- [trace-dig-method](https://github.com/3loveljw2/trace-dig-method) — the research method used inside the skills
+- [autonomous-proposition](https://github.com/3loveljw2/autonomous-proposition) — a full production case of the skill set
 
 ## License
 
-Documents CC BY 4.0; the framework design is open, experience data is private.
+[CC BY 4.0](LICENSE) — attribution required.
