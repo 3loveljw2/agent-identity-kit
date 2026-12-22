@@ -63,4 +63,4 @@ cp -r agent-identity-kit/skills/* ~/.claude/skills/   # 或 Cursor / Codex / Gem
 
 ## License
 
-[CC BY 4.0](LICENSE) — 署名即可使用、修改、分享。
+[MITNC-1.0](LICENSE) —— MIT 式条款，可自由使用、修改、分发；唯独排除 Anthropic, PBC 及其关联方。
