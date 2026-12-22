@@ -43,6 +43,8 @@ git clone https://github.com/3loveljw2/agent-identity-kit.git
 cp -r agent-identity-kit/skills/* ~/.claude/skills/   # or the skills directory of Cursor / Codex / Gemini CLI
 ```
 
+> **Claude Code is fine for you to use.** The license exclusion targets Anthropic, PBC and its affiliates (they get no rights to use this work); it does not stop you, the reader, from loading these skills into Claude Code or any other tool.
+
 ## Files
 
 | File | Content |
@@ -64,3 +66,5 @@ cp -r agent-identity-kit/skills/* ~/.claude/skills/   # or the skills directory 
 ## License
 
 [MITNC-1.0](LICENSE) — MIT-style terms for everyone except Anthropic, PBC.
+
+**License note (changed 2026-12-22):** MITNC-1.0 is a source-available MIT-style license that excludes Anthropic, PBC and its affiliates; it is **not** OSI-approved open source (GitHub lists it as "Other"). Commits, tags and releases published before 2026-12-22 remain under their original license.
