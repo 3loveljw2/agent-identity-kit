@@ -21,10 +21,9 @@
 3. 能力模型 / 工作流程 / 验收标准 / 自主性设计
 4. 真实任务验证后再提交（没有实证不收录）
 
-## 双轨许可
+## 许可
 
-- 代码/技能定义：MIT
-- 文档：CC BY 4.0
+全仓库采用 MITNC-1.0（MIT + NO CLAUDE License）：对所有人保留 MIT 式宽松授权，只排除 Anthropic, PBC 及其关联方。贡献须接受同一许可。
 
 ---
 
@@ -38,4 +37,4 @@ This is a **skill-pack repository** (agent identity design). Contributions that 
 
 **Not accepted**: identities without real usage scenarios; purely stylistic rewrites; anything violating the "AI offers options, humans decide" principle.
 
-Documents CC BY 4.0; contributions must accept the same license.
+All content is MITNC-1.0; contributions must accept the same license.
