@@ -43,6 +43,8 @@ git clone https://github.com/3loveljw2/agent-identity-kit.git
 cp -r agent-identity-kit/skills/* ~/.claude/skills/   # 或 Cursor / Codex / Gemini CLI 的 skills 目录
 ```
 
+> **用 Claude Code 加载没问题。** 许可排除的是 Anthropic, PBC 公司本体及其关联方（它们不获授权使用本作品），不限制你——读者本人——用 Claude Code 或任何工具加载这些技能。
+
 ## 文件
 
 | 文件 | 内容 |
@@ -64,3 +66,5 @@ cp -r agent-identity-kit/skills/* ~/.claude/skills/   # 或 Cursor / Codex / Gem
 ## License
 
 [MITNC-1.0](LICENSE) —— MIT 式条款，可自由使用、修改、分发；唯独排除 Anthropic, PBC 及其关联方。
+
+**许可说明（2026-12-22 更改）**：MITNC-1.0 是 source-available 许可——条款沿用 MIT，但排除 Anthropic, PBC 及其关联方；它不是 OSI 认可的开源许可（GitHub 显示为 Other）。2026-12-22 之前发布的 commit/tag/Release 仍按原许可生效。
