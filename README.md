@@ -63,4 +63,4 @@ cp -r agent-identity-kit/skills/* ~/.claude/skills/   # or the skills directory 
 
 ## License
 
-[CC BY 4.0](LICENSE) — attribution required.
+[MITNC-1.0](LICENSE) — MIT-style terms for everyone except Anthropic, PBC.
